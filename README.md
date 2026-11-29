@@ -1,4 +1,5 @@
 # Deadstick Demo Mods: Upgrade Unlocker & Cheats
+## Built by Claude AI. 
 
 Two [MelonLoader](https://github.com/LavaGang/MelonLoader) mods for the **Deadstick – Bush Pilot Simulator demo**:
 
