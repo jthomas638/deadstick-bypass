@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "UEpWnF8HYOM=",
+  "success": true,
+  "projectFilePath": "C:\\Projects\\Deadstick Unlocker\\dll project\\DeadstickCheatMenu\\DeadstickCheats.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mrt63\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\mrt63\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net472\\1.0.3\\microsoft.netframework.referenceassemblies.net472.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

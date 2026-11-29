@@ -1,0 +1,9 @@
+C:\Projects\Deadstick Unlocker\dll project\DeadstickCheatMenu\bin\Debug\net472\DeadstickCheats.dll
+C:\Projects\Deadstick Unlocker\dll project\DeadstickCheatMenu\bin\Debug\net472\DeadstickCheats.pdb
+C:\Projects\Deadstick Unlocker\dll project\DeadstickCheatMenu\obj\Debug\net472\DeadstickCheats.csproj.AssemblyReference.cache
+C:\Projects\Deadstick Unlocker\dll project\DeadstickCheatMenu\obj\Debug\net472\DeadstickCheats.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Deadstick Unlocker\dll project\DeadstickCheatMenu\obj\Debug\net472\DeadstickCheats.AssemblyInfoInputs.cache
+C:\Projects\Deadstick Unlocker\dll project\DeadstickCheatMenu\obj\Debug\net472\DeadstickCheats.AssemblyInfo.cs
+C:\Projects\Deadstick Unlocker\dll project\DeadstickCheatMenu\obj\Debug\net472\DeadstickCheats.csproj.CoreCompileInputs.cache
+C:\Projects\Deadstick Unlocker\dll project\DeadstickCheatMenu\obj\Debug\net472\DeadstickCheats.dll
+C:\Projects\Deadstick Unlocker\dll project\DeadstickCheatMenu\obj\Debug\net472\DeadstickCheats.pdb
