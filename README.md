@@ -1,4 +1,4 @@
-# Deadstick Demo Mods: Upgrade Unlocker & Cheats
+# Deadstick Demo Mods: Upgrade Bypass & Cheats
 ## Built by Claude AI. 
 ### Inspired by PARTY_S1ZE's mods, Claude may have used some of his mod ideas to create this one. 
 
